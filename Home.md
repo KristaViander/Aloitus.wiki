@@ -18,3 +18,6 @@ def huuhaa(etunimi, sukunimi):
     print('Mitäs tänään tehtäisiin?')
 ```
 
+> :warning: Älä koskaan koodaa ylikahta tuntia yhteen menoon.
+
+> :bulb: Kätevä tapa...
